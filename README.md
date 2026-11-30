@@ -1,49 +1,53 @@
 # Gaëtan MUSHAGALUSA
 
-**Student Innovator · Team Leadership · AI-Assisted Projects · Web Foundations**
+**Student Innovator · Project Coordinator · Technology & Education**
 
-I am a student interested in technology, innovation, entrepreneurship, education, and environmental sustainability. I enjoy turning ideas into structured projects, bringing people together around shared goals, and using digital tools to explore practical solutions.
+*Turning ideas into practical projects — learning, building, and improving one step at a time.*
 
-## About Me
+I am a student interested in technology, programming, innovation, entrepreneurship, education, and environmental sustainability. I enjoy exploring ideas, learning through practical work, and organizing projects that can create useful outcomes.
 
-- **Leadership and coordination:** I have taken leadership and presidential responsibilities in clubs and group activities. I enjoy organizing people, clarifying goals, coordinating tasks, and helping a team move forward.
-- **Technology and building:** I have practical foundations in **HTML and CSS** and use generative AI tools to help explore ideas, create prototypes, learn, and support project development.
-- **Visual communication:** I have experience working with **Canva, Photoshop, and CapCut** to prepare visual materials, presentations, and video content.
-- **Areas of interest:** Technology, education, productivity, entrepreneurship, and environmental sustainability.
+## About
 
-## Skills and Tools
+- **Technology:** building my foundations in web development and exploring software projects.
+- **Project coordination:** planning activities, organizing tasks, and working with others toward shared goals.
+- **Digital communication:** creating visual materials and presentations with Canva, Photoshop, and CapCut.
+- **Responsible innovation:** interested in educational technology, accessibility, and environmental sustainability.
 
-| Area | Skills and tools |
+## Tools & areas I am developing
+
+| Area | Current focus |
 | --- | --- |
-| Web foundations | HTML, CSS |
-| AI-assisted work | Generative AI tools, idea exploration, prototyping support |
-| Visual communication | Canva, Photoshop |
+| Web development | HTML, CSS, JavaScript |
+| Programming | Learning and practicing Python |
+| AI-assisted development | Research, prototyping, reviewing, and improving ideas |
+| Visual creation | Canva, Photoshop |
 | Video editing | CapCut |
-| Teamwork | Leadership, coordination, planning, communication |
+| Collaboration | GitHub, documentation, planning, teamwork |
 
-I describe my skills honestly and continue to develop them through practice. AI tools support my work; I aim to understand, review, and improve the results rather than rely on generated output without checking it.
+I aim to describe my abilities honestly. I use digital and AI tools as support, while continuing to learn, review, test, and understand the work I publish.
 
-## Projects and Explorations
+## Featured projects
 
-The following are projects and areas I have explored. Their status may differ: some are concepts or planning work, while others may be prototypes or ongoing development.
+| Project | Description | Status |
+| --- | --- | --- |
+| [Books Up](https://github.com/gaetan-mushagalusa/BooksUp) | Digital library interface connected to open catalogues, with integrated Wikisource reading and source-rights information. | Prototype / ongoing |
+| [EcoPulse](https://github.com/gaetan-mushagalusa/EcoPulse) | Desktop software exploration focused on energy awareness and ecological computing. | In development |
+| [Personal portfolio](https://gaetan-mushagalusa.github.io/) | A bilingual presentation of my interests, skills, projects, and initiatives. | Online |
+| [EcoPulse Omni / OmniDrive](https://github.com/gaetan-mushagalusa/EcoPulse) | Exploration of responsible computing and portable software experiences. | Concept / research |
 
-- **Books Up** — A digital library concept focused on discovering, organizing, and accessing books, with attention to copyright and authorized distribution.
-- **EcoPulse Omni / OmniDrive** — An exploration of ecological computing and desktop/portable software experiences.
-- **Litex Search** — A concept for a search experience with a distinct technology-oriented identity.
+## Current focus
 
-I will add project repositories, demonstrations, screenshots, and technical details as each project is ready to be shared publicly.
+- Strengthening my web development and programming foundations.
+- Improving project documentation and the quality of my GitHub repositories.
+- Building practical prototypes and documenting their real capabilities.
+- Exploring technology that supports learning and environmental responsibility.
 
-## How I Work
+## Connect
 
-I value clear goals, respectful leadership, shared responsibility, curiosity, and practical learning. I like helping a group organize its ideas and turn them into an achievable plan. I am especially interested in collaborative projects where technology can contribute to education, productivity, or positive environmental impact.
-
-## Current Focus
-
-- Strengthening my web development foundations.
-- Learning through practical projects and documenting what I build.
-- Improving my use of GitHub and collaborative development workflows.
-- Exploring responsible ways to use generative AI in project creation.
+- **Portfolio:** [gaetan-mushagalusa.github.io](https://gaetan-mushagalusa.github.io/)
+- **GitHub:** [@gaetan-mushagalusa](https://github.com/gaetan-mushagalusa)
+- **LinkedIn:** [Gaëtan MGA](https://www.linkedin.com/in/ga%C3%ABtan-mga-9552973b2/)
 
 ---
 
-*Thanks for visiting my profile. I am learning, building, and documenting my progress one project at a time.*
+*“I never just play. Either I succeed, or I learn.”*
