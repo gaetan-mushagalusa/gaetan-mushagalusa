@@ -49,4 +49,4 @@ I aim to describe my abilities honestly. I use digital and AI tools as support, 
 
 ---
 
-*“I don't just play. I either succeed or learn.”*
+*“I never play. I either succeed or learn.”*
