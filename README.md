@@ -33,7 +33,6 @@ I aim to describe my abilities honestly. I use digital and AI tools as support, 
 | [Books Up](https://github.com/gaetan-mushagalusa/BooksUp) | Digital library interface connected to open catalogues, with integrated Wikisource reading and source-rights information. | Prototype / ongoing |
 | [EcoPulse](https://github.com/gaetan-mushagalusa/EcoPulse) | Desktop software exploration focused on energy awareness and ecological computing. | In development |
 | [Personal portfolio](https://gaetan-mushagalusa.github.io/) | A bilingual presentation of my interests, skills, projects, and initiatives. | Online |
-| [EcoPulse Omni / OmniDrive](https://github.com/gaetan-mushagalusa/EcoPulse) | Exploration of responsible computing and portable software experiences. | Concept / research |
 
 ## Current focus
 
@@ -50,4 +49,4 @@ I aim to describe my abilities honestly. I use digital and AI tools as support, 
 
 ---
 
-*“I never just play. Either I succeed, or I learn.”*
+*“I don't just play. I either succeed or learn.”*
